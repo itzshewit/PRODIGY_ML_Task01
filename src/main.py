@@ -77,7 +77,7 @@ def main():
     os.makedirs("../results", exist_ok=True)
     
     # Save model
-    model.save_model("../results/house_price_model.joblib")
+    model.save_model("results/house_price_model.joblib")
     
     # Step 5: Visualization
     print("\n🎨 STEP 5: Visualization")
@@ -94,7 +94,7 @@ def main():
         y_pred=y_pred,
         train_metrics=training_history['train_metrics'],
         test_metrics=evaluation_results['metrics'],
-        save_dir='../results/'
+        save_dir='results/'
     )
     
     # Step 6: Generate Report
